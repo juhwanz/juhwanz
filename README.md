@@ -34,7 +34,7 @@
 ```java
 public class HongJuHwan {
     String role      = "Backend Developer";
-    String education = "강원대학교 컴퓨터공학과 졸업";
+    String education = "강원대학교 컴퓨터공학과 졸업 (2026.02)";
     String training  = "신한DS 금융 SW 아카데미 7기 수료 (2026.11)";
     String[] focus   = { "Transaction", "Concurrency", "Idempotency", "Failure Recovery" };
     String motto     = "사용자는 새로운 경험만, 장애는 내가 뒤에서 조용히";
@@ -54,7 +54,7 @@ public class HongJuHwan {
 | **2026.11** | 🥇 **신한DS 금융 SW 아카데미 7기 — 개인 우수상** |
 | **2026.11** | 🥉 **신한DS 금융 SW 아카데미 7기 — 팀 장려상** |
 | **2026.11** | 🎓 신한DS 금융 SW 아카데미 7기 수료 |
-| — | 🎓 강원대학교 컴퓨터공학과 졸업 |
+| **2026.02** | 🎓 강원대학교 컴퓨터공학과 졸업 |
 
 <br/>
 
