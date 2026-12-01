@@ -1,29 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hong%20Ju%20Hwan&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
-
-<a href="https://github.com/juhwanz">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=1000&color=2C9CB5&center=true&vCenter=true&width=640&lines=%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98+%EC%A0%95%ED%95%A9%EC%84%B1%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%A9%EB%8B%88%EB%8B%A4;%EB%8F%99%EC%8B%9C%EC%84%B1%EA%B3%BC+%EB%A9%B1%EB%93%B1%EC%84%B1%EC%9D%84+%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A1%9C+%EC%A6%9D%EB%AA%85%ED%95%A9%EB%8B%88%EB%8B%A4;%EC%9E%A5%EC%95%A0%EB%8A%94+%EC%82%AC%EC%9A%A9%EC%9E%90+%EB%AA%A8%EB%A5%B4%EA%B2%8C%2C+%EB%92%A4%EC%97%90%EC%84%9C+%EC%A1%B0%EC%9A%A9%ED%9E%88+%EC%B2%98%EB%A6%AC%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
-</a>
+<img src="./assets/hero.svg" width="100%" alt="Hong Ju Hwan — Backend Developer status page" />
 
 <br/><br/>
 
-<table>
-  <tr>
-    <td align="center">
-      <br/>
-      <b>💡 My Motto</b>
-      <h3>" 사용자에게는 새로운 경험만, 장애는 보이지 않는 곳에서 "</h3>
-      <sub>사용자는 아무 일도 없었던 것처럼 서비스를 즐기고,<br/>장애는 뒤에서 제가 조용히 감지하고, 복구하고, 다시 일어나지 않게 만듭니다.</sub>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<a href="mailto:ghdwnghks209@naver.com"><img src="https://img.shields.io/badge/Email-ghdwnghks209%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
-<a href="https://github.com/juhwanz?tab=repositories"><img src="https://img.shields.io/badge/Repositories-juhwanz-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:ghdwnghks209@naver.com"><img src="https://img.shields.io/badge/Email-ghdwnghks209%40naver.com-0d1117?style=for-the-badge&logo=naver&logoColor=03C75A&labelColor=0d1117" /></a>
+<a href="https://github.com/juhwanz?tab=repositories"><img src="https://img.shields.io/badge/GitHub-juhwanz-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
+<img src="https://img.shields.io/badge/Status-Open_to_Work-0d1117?style=for-the-badge&logo=statuspage&logoColor=3fb950&labelColor=0d1117" />
 
 </div>
 
@@ -47,6 +30,16 @@ public class HongJuHwan {
 
 <br/>
 
+## 🔧 Behind the Scenes
+
+<div align="center">
+<img src="./assets/behind-the-scenes.svg" width="100%" alt="사용자는 주문 완료만 보고, 뒤에서는 락 대기·중복 요청·결제 실패가 조용히 처리되는 로그" />
+<br/>
+<sub>※ E-Shop · CakeShop · DonWorry에서 실제로 다룬 장애 시나리오를 한 화면으로 재구성한 연출입니다.</sub>
+</div>
+
+<br/>
+
 ## 🏆 Education & Awards
 
 | 기간 | 내용 |
@@ -55,6 +48,8 @@ public class HongJuHwan {
 | **2026.11** | 🥉 **신한DS 금융 SW 아카데미 7기 — 팀 장려상** |
 | **2026.05 ~ 2026.11** | 🎓 신한DS 금융 SW 아카데미 7기 수료 |
 | **2026.02** | 🎓 강원대학교 컴퓨터공학과 졸업 |
+
+<br/>
 
 <br/>
 
@@ -93,9 +88,13 @@ public class HongJuHwan {
 
 <br/>
 
+<br/>
+
 ## 🚀 Featured Projects
 
 ### 🗂 Repository Map
+
+<sub>팀 레포와 수료 후 개인적으로 이어가는 레포를 구분했습니다.</sub>
 
 | 프로젝트 | 👥 팀 레포 | 🙋 개인 레포 | 관계 |
 |---|---|---|---|
@@ -106,21 +105,13 @@ public class HongJuHwan {
 
 <br/>
 
-### 💳 DonWorry &nbsp;<sub>신한DS 금융 SW 아카데미 7기 팀 프로젝트</sub>
+<br/>
 
-> **온라인 가맹점을 위한 결제·정산 관리와 이상거래(FDS)·내부자 이상 접근 대응 B2B 서비스**
+<a href="https://github.com/team-sweethan/DonWorry"><img src="./assets/card-donworry.svg" width="100%" alt="DonWorry" /></a>
 
-![Java](https://img.shields.io/badge/Java-21-E76F00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Modulith](https://img.shields.io/badge/Spring_Modulith-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![React](https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-LangGraph-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-```text
-결제 요청 → 위험평가 → 의심 결제 보류 → 사건 조사(AI 보고서) → 직원 판정 → 매입/취소 → 정산(D+3)
-```
+<details>
+<summary><b>💳 DonWorry — 설계와 검증 자세히 보기</b></summary>
+<br/>
 
 | 관점 | 설계와 검증 |
 |---|---|
@@ -130,23 +121,18 @@ public class HongJuHwan {
 | **AI Integration** | FastAPI + LangGraph 조사 서버가 읽기 전용 Tool API로 증거 수집, **최종 판정은 직원이 수행** |
 | **Evidence** | 80건 이상의 ADR로 설계 결정 기록, GitHub Actions CI, VM 배포·백업·복구 스크립트 |
 
-<p>
-  <a href="https://github.com/team-sweethan/DonWorry"><img src="https://img.shields.io/badge/Team_Repository-DonWorry-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://github.com/juhwanz/donworry_personal"><img src="https://img.shields.io/badge/Personal_Improvement-donworry__personal-181717?style=for-the-badge&logo=github" /></a>
-</p>
+<a href="https://github.com/team-sweethan/DonWorry"><img src="https://img.shields.io/badge/Team_Repository-DonWorry-2C9CB5?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+<a href="https://github.com/juhwanz/donworry_personal"><img src="https://img.shields.io/badge/Personal-donworry__personal-2C9CB5?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+
+</details>
 
 <br/>
 
-### 🛒 E-Shop &nbsp;<sub>개인 프로젝트</sub>
+<a href="https://github.com/juhwanz/eshop-refac"><img src="./assets/card-eshop.svg" width="100%" alt="E-Shop" /></a>
 
-> **고트래픽 주문 환경의 재고 정합성·멱등성·상품 단위 대기열을 검증하는 Spring Boot 백엔드 PoC**
-
-![Java](https://img.shields.io/badge/Java-21-E76F00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-11.8-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-Redisson-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<details>
+<summary><b>🛒 E-Shop — 설계와 검증 자세히 보기</b></summary>
+<br/>
 
 | 관점 | 설계와 검증 |
 |---|---|
@@ -156,27 +142,20 @@ public class HongJuHwan {
 | **Performance** | QueryDSL Offset Page / No-Offset Slice 분리, Hibernate Batch Fetch 적용 |
 | **Evidence** | Testcontainers 동시성·통합 테스트, 반복 가능한 k6 baseline, GitHub Actions와 Gitleaks |
 
-<p>
-  <a href="https://github.com/juhwanz/eshop-refac"><img src="https://img.shields.io/badge/Repository-E--Shop-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/architecture.md"><img src="https://img.shields.io/badge/Docs-Architecture-4285F4?style=for-the-badge" /></a>
-  <a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/testing.md"><img src="https://img.shields.io/badge/Docs-Testing-25A162?style=for-the-badge" /></a>
-  <a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/load-testing.md"><img src="https://img.shields.io/badge/Docs-Load_Test-EF652A?style=for-the-badge" /></a>
-</p>
+<a href="https://github.com/juhwanz/eshop-refac"><img src="https://img.shields.io/badge/Repository-eshop--refac-EF652A?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+<a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/architecture.md"><img src="https://img.shields.io/badge/Docs-Architecture-EF652A?style=for-the-badge&labelColor=0d1117" /></a>
+<a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/testing.md"><img src="https://img.shields.io/badge/Docs-Testing-EF652A?style=for-the-badge&labelColor=0d1117" /></a>
+<a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/load-testing.md"><img src="https://img.shields.io/badge/Docs-Load_Test-EF652A?style=for-the-badge&labelColor=0d1117" /></a>
+
+</details>
 
 <br/>
 
-### 🎂 CakeShop &nbsp;<sub>신한DS 금융 SW 아카데미 7기 팀 프로젝트</sub>
+<a href="https://github.com/team-sweethan/cakeshop"><img src="./assets/card-cakeshop.svg" width="100%" alt="CakeShop" /></a>
 
-> **상품 탐색부터 주문·결제·픽업, 회원·커뮤니티·관리자 운영까지 연결한 팀 커머스 프로젝트** <br/>
-> DonWorry의 가맹점 연동 사례로도 사용됩니다.
-
-![Java](https://img.shields.io/badge/Java-21-E76F00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.0.2-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+<details>
+<summary><b>🎂 CakeShop — 설계와 검증 자세히 보기</b></summary>
+<br/>
 
 | 관점 | 설계와 검증 |
 |---|---|
@@ -185,12 +164,13 @@ public class HongJuHwan {
 | **Database** | Flyway migration으로 스키마 이력 관리 |
 | **Testing** | MariaDB Testcontainers 통합 테스트와 GitHub Actions 빌드 검증 |
 | **Storage** | 공통 저장소 계약과 AWS SDK for Java v2 기반 S3 연동 |
+| **Integration** | DonWorry 결제 연동을 위해 리팩터링한 가맹점 쇼핑몰 버전 운영 |
 
-<p>
-  <a href="https://github.com/team-sweethan/cakeshop"><img src="https://img.shields.io/badge/Team_Repository-cakeshop-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://github.com/team-sweethan/cakeshop_refactoring"><img src="https://img.shields.io/badge/DonWorry_연동-cakeshop__refactoring-0F2027?style=for-the-badge&logo=github" /></a>
-  <a href="https://github.com/juhwanz/cakeshop_PV"><img src="https://img.shields.io/badge/Personal_Improvement-cakeshop__PV-181717?style=for-the-badge&logo=github" /></a>
-</p>
+<a href="https://github.com/team-sweethan/cakeshop"><img src="https://img.shields.io/badge/Team_Repository-cakeshop-E86A92?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+<a href="https://github.com/team-sweethan/cakeshop_refactoring"><img src="https://img.shields.io/badge/DonWorry_연동-cakeshop__refactoring-E86A92?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+<a href="https://github.com/juhwanz/cakeshop_PV"><img src="https://img.shields.io/badge/Personal-cakeshop__PV-E86A92?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
+
+</details>
 
 <br/>
 
@@ -218,4 +198,6 @@ Problem → Constraints & Failure Scenarios → Decision → Implementation → 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt="All systems operational" />
