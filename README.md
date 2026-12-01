@@ -23,23 +23,13 @@ public class HongJuHwan {
     String education = "강원대학교 컴퓨터공학과 졸업 (2026.02)";
     String training  = "신한DS 금융 SW 아카데미 7기 (2026.05 ~ 2026.11)";
     String[] focus   = { "Transaction", "Concurrency", "Idempotency", "Failure Recovery" };
-    String motto     = "사용자는 새로운 경험만, 장애는 내가 뒤에서 조용히";
+    String goal      = "사용자는 새로운 경험만, 장애는 보이지 않는 곳에서";
 }
 ```
 
 - ☕ **Java / Spring 기반 백엔드 개발**에 집중하고 있어요.
 - 🔒 기능 구현을 넘어 **트랜잭션 경계, 동시성, 멱등성, 조회 성능, 실패 복구**까지 함께 고민해요.
 - 📝 기술 선택을 `문제 → 제약과 실패 시나리오 → 선택 → 구현 → 검증 → Trade-off` 흐름으로 기록해요.
-
-<br/>
-
-## 🔧 보이지 않는 곳에서 일어나는 일
-
-<div align="center">
-<img src="./assets/behind-the-scenes.svg" width="100%" alt="사용자는 주문 완료만 보고, 뒤에서는 락 대기·중복 요청·결제 실패가 조용히 처리되는 로그" />
-<br/>
-<sub>※ E-Shop · CakeShop · DonWorry에서 실제로 다룬 장애 시나리오를 한 화면으로 재구성한 연출이에요.</sub>
-</div>
 
 <br/>
 
@@ -108,17 +98,11 @@ public class HongJuHwan {
 
 <br/>
 
-<br/>
-
 <a href="https://github.com/team-sweethan/DonWorry"><img src="./assets/card-donworry.svg" width="100%" alt="DonWorry" /></a>
-
-<details>
-<summary><b>💳 DonWorry — 설계와 검증 자세히 보기 (클릭)</b></summary>
-<br/>
 
 | 관점 | 설계와 검증 |
 |---|---|
-| **My Role** | `identity` 모듈 담당 — 계정·권한·가맹점·이용 신청, **직원 접근 기록과 계정 보안 정지** · 프론트엔드 병행 |
+| **내 역할** | `identity` 모듈 담당 — 계정·권한·가맹점·이용 신청, **직원 접근 기록과 계정 보안 정지** · 프론트엔드 병행 |
 | **Architecture** | Spring Modulith 기반 모듈러 모놀리스, 공개 `api/` 경계와 모듈 의존 규칙 자동 검사, 커밋 후 이벤트 |
 | **Security** | 내부자 이상 접근 탐지·관제, CSRF 기본 활성화, 운영 프로필에서 시연용 API 차단, 개인정보 암호화·HMAC |
 | **AI Integration** | FastAPI + LangGraph 조사 서버가 읽기 전용 Tool API로 증거 수집, **최종 판정은 직원이 수행** |
@@ -127,15 +111,9 @@ public class HongJuHwan {
 <a href="https://github.com/team-sweethan/DonWorry"><img src="https://img.shields.io/badge/Team_Repository-DonWorry-2C9CB5?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
 <a href="https://github.com/juhwanz/donworry_personal"><img src="https://img.shields.io/badge/Personal-donworry__personal-2C9CB5?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
 
-</details>
-
 <br/>
 
 <a href="https://github.com/juhwanz/eshop-refac"><img src="./assets/card-eshop.svg" width="100%" alt="E-Shop" /></a>
-
-<details>
-<summary><b>🛒 E-Shop — 설계와 검증 자세히 보기 (클릭)</b></summary>
-<br/>
 
 | 관점 | 설계와 검증 |
 |---|---|
@@ -150,15 +128,9 @@ public class HongJuHwan {
 <a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/testing.md"><img src="https://img.shields.io/badge/Docs-Testing-EF652A?style=for-the-badge&labelColor=0d1117" /></a>
 <a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/load-testing.md"><img src="https://img.shields.io/badge/Docs-Load_Test-EF652A?style=for-the-badge&labelColor=0d1117" /></a>
 
-</details>
-
 <br/>
 
 <a href="https://github.com/team-sweethan/cakeshop"><img src="./assets/card-cakeshop.svg" width="100%" alt="CakeShop" /></a>
-
-<details>
-<summary><b>🎂 CakeShop — 설계와 검증 자세히 보기 (클릭)</b></summary>
-<br/>
 
 | 관점 | 설계와 검증 |
 |---|---|
@@ -173,7 +145,15 @@ public class HongJuHwan {
 <a href="https://github.com/team-sweethan/cakeshop_refactoring"><img src="https://img.shields.io/badge/DonWorry_연동-cakeshop__refactoring-E86A92?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
 <a href="https://github.com/juhwanz/cakeshop_PV"><img src="https://img.shields.io/badge/Personal-cakeshop__PV-E86A92?style=for-the-badge&logo=github&labelColor=0d1117" /></a>
 
-</details>
+<br/>
+
+## 🔧 보이지 않는 곳에서 일어나는 일
+
+<div align="center">
+<img src="./assets/behind-the-scenes.svg" width="100%" alt="사용자는 주문 완료만 보고, 뒤에서는 락 대기·중복 요청·결제 실패가 조용히 처리되는 로그" />
+<br/>
+<sub>※ E-Shop · CakeShop · DonWorry에서 실제로 다룬 장애 시나리오를 한 화면으로 재구성한 연출이에요.</sub>
+</div>
 
 <br/>
 

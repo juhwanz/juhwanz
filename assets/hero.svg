@@ -23,7 +23,7 @@
 <text x="40" y="104" class="sans" font-size="46" font-weight="800" fill="#e6edf3" letter-spacing="-1">홍주환<tspan dx="14" font-size="20" font-weight="600" fill="#8b949e" letter-spacing="0">Hong Ju Hwan</tspan></text>
 <text x="42" y="134" class="sans" font-size="17" fill="#8b949e">Java / Spring 백엔드 개발자 <tspan fill="#2C9CB5">·</tspan> 신한DS 금융 SW 아카데미 7기 수료</text>
 <text x="40" y="160" class="sans" font-size="12" font-weight="600" fill="#8b949e">점검 항목</text>
-<text x="230" y="160" class="sans" font-size="12" fill="#8b949e">장애가 생겨도, 사용자가 알아채기 전에 복구돼요</text>
+<text x="230" y="160" class="sans" font-size="12" fill="#8b949e">제가 지향하는 상태예요 · 장애가 생겨도 사용자가 알아채기 전에 복구 (연출)</text>
 <text x="40" y="182" class="sans" font-size="14" font-weight="600" fill="#c9d1d9">트랜잭션 정합성</text>
 <rect x="230.0" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="241.4" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
@@ -202,5 +202,5 @@
 <text x="800" y="263" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">정상</text>
 <line x1="40" y1="302" x2="800" y2="302" stroke="#30363d" stroke-dasharray="3 4"/>
 <text x="420.0" y="342" class="sans" font-size="21" font-weight="700" fill="#e6edf3" text-anchor="middle"><tspan fill="#2C9CB5">“</tspan> 사용자에게는 새로운 경험만, 장애는 보이지 않는 곳에서 <tspan fill="#2C9CB5">”</tspan></text>
-<text x="420.0" y="368" class="sans" font-size="13" fill="#8b949e" text-anchor="middle">장애는 제가 뒤에서 조용히 감지하고, 복구하고, 다시 일어나지 않게 만들게요.</text>
+<text x="420.0" y="368" class="sans" font-size="13" fill="#8b949e" text-anchor="middle">장애를 감지하고, 복구하고, 다시 일어나지 않게 만드는 백엔드 개발자를 목표로 해요.</text>
 </svg>

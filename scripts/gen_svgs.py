@@ -83,7 +83,7 @@ def hero():
     cells, cw, gap = 42, 8, 3.4
     x0, y0, rh = 230, 168, 27
     body.append(f'<text x="40" y="{y0-8}" class="sans" font-size="12" font-weight="600" fill="{MUTED}">점검 항목</text>')
-    body.append(f'<text x="{x0}" y="{y0-8}" class="sans" font-size="12" fill="{MUTED}">장애가 생겨도, 사용자가 알아채기 전에 복구돼요</text>')
+    body.append(f'<text x="{x0}" y="{y0-8}" class="sans" font-size="12" fill="{MUTED}">제가 지향하는 상태예요 · 장애가 생겨도 사용자가 알아채기 전에 복구 (연출)</text>')
     style = []
     k = 0
     for r, name in enumerate(rows):
@@ -104,7 +104,7 @@ def hero():
     my = y0 + 4 * rh + 26
     body.append(f'<line x1="40" y1="{my}" x2="{W-40}" y2="{my}" stroke="{BORDER}" stroke-dasharray="3 4"/>')
     body.append(f'<text x="{W/2}" y="{my+40}" class="sans" font-size="21" font-weight="700" fill="{TEXT}" text-anchor="middle"><tspan fill="{TEAL}">“</tspan> 사용자에게는 새로운 경험만, 장애는 보이지 않는 곳에서 <tspan fill="{TEAL}">”</tspan></text>')
-    body.append(f'<text x="{W/2}" y="{my+66}" class="sans" font-size="13" fill="{MUTED}" text-anchor="middle">장애는 제가 뒤에서 조용히 감지하고, 복구하고, 다시 일어나지 않게 만들게요.</text>')
+    body.append(f'<text x="{W/2}" y="{my+66}" class="sans" font-size="13" fill="{MUTED}" text-anchor="middle">장애를 감지하고, 복구하고, 다시 일어나지 않게 만드는 백엔드 개발자를 목표로 해요.</text>')
     return frame(W, H, "\n".join(body), "\n".join(style))
 
 
@@ -138,7 +138,7 @@ def behind():
     style = []
     lx, ly, lh = 282, 84, 26
     for i, (lvl, col, msg) in enumerate(lines):
-        start = 0.6 + i * 1.05
+        start = 0.1 + i * 1.05
         a = start / T * 100
         b = (start + 0.25) / T * 100
         style.append(f"@keyframes l{i}{{0%,{a:.1f}%{{opacity:0;transform:translateX(-6px)}}{b:.1f}%,90%{{opacity:1;transform:none}}96%,100%{{opacity:0}}}}")
@@ -146,7 +146,7 @@ def behind():
         y = ly + i * lh
         body.append(f'<g class="l{i}"><text x="{lx}" y="{y}" class="mono" font-size="13"><tspan fill="#484f58">{i+1:02d}  </tspan>'
                     f'<tspan fill="{col}" font-weight="700">{lvl}</tspan><tspan fill="#c9d1d9">  {esc(msg)}</tspan></text></g>')
-    ok_start = (0.6 + len(lines) * 1.05 - 0.6) / T * 100
+    ok_start = (0.1 + len(lines) * 1.05 - 0.6) / T * 100
     style.append(f"@keyframes ok{{0%,{ok_start:.1f}%{{opacity:0}}{ok_start+3:.1f}%,90%{{opacity:1}}96%,100%{{opacity:0}}}}")
     style.append(f".ok{{animation:ok {T}s infinite}}")
     # cursor

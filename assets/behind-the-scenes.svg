@@ -6,25 +6,25 @@
 </defs>
 <style>
   .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
-  @keyframes l0{0%,4.3%{opacity:0;transform:translateX(-6px)}6.1%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+  @keyframes l0{0%,0.7%{opacity:0;transform:translateX(-6px)}2.5%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l0{animation:l0 14.0s infinite}
-@keyframes l1{0%,11.8%{opacity:0;transform:translateX(-6px)}13.6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l1{0%,8.2%{opacity:0;transform:translateX(-6px)}10.0%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l1{animation:l1 14.0s infinite}
-@keyframes l2{0%,19.3%{opacity:0;transform:translateX(-6px)}21.1%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l2{0%,15.7%{opacity:0;transform:translateX(-6px)}17.5%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l2{animation:l2 14.0s infinite}
-@keyframes l3{0%,26.8%{opacity:0;transform:translateX(-6px)}28.6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l3{0%,23.2%{opacity:0;transform:translateX(-6px)}25.0%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l3{animation:l3 14.0s infinite}
-@keyframes l4{0%,34.3%{opacity:0;transform:translateX(-6px)}36.1%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l4{0%,30.7%{opacity:0;transform:translateX(-6px)}32.5%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l4{animation:l4 14.0s infinite}
-@keyframes l5{0%,41.8%{opacity:0;transform:translateX(-6px)}43.6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l5{0%,38.2%{opacity:0;transform:translateX(-6px)}40.0%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l5{animation:l5 14.0s infinite}
-@keyframes l6{0%,49.3%{opacity:0;transform:translateX(-6px)}51.1%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l6{0%,45.7%{opacity:0;transform:translateX(-6px)}47.5%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l6{animation:l6 14.0s infinite}
-@keyframes l7{0%,56.8%{opacity:0;transform:translateX(-6px)}58.6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l7{0%,53.2%{opacity:0;transform:translateX(-6px)}55.0%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l7{animation:l7 14.0s infinite}
-@keyframes l8{0%,64.3%{opacity:0;transform:translateX(-6px)}66.1%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l8{0%,60.7%{opacity:0;transform:translateX(-6px)}62.5%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l8{animation:l8 14.0s infinite}
-@keyframes ok{0%,67.5%{opacity:0}70.5%,90%{opacity:1}96%,100%{opacity:0}}
+@keyframes ok{0%,63.9%{opacity:0}66.9%,90%{opacity:1}96%,100%{opacity:0}}
 .ok{animation:ok 14.0s infinite}
   
 </style>
