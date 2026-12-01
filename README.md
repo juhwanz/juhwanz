@@ -3,8 +3,22 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hong%20Ju%20Hwan&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/juhwanz">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=1000&color=2C9CB5&center=true&vCenter=true&width=640&lines=%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98+%EC%A0%95%ED%95%A9%EC%84%B1%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%A9%EB%8B%88%EB%8B%A4;%EB%8F%99%EC%8B%9C%EC%84%B1%EA%B3%BC+%EB%A9%B1%EB%93%B1%EC%84%B1%EC%9D%84+%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A1%9C+%EC%A6%9D%EB%AA%85%ED%95%A9%EB%8B%88%EB%8B%A4;%EC%8B%A4%ED%8C%A8%ED%95%B4%EB%8F%84+%EB%B3%B5%EA%B5%AC%EB%90%98%EB%8A%94+%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=1000&color=2C9CB5&center=true&vCenter=true&width=640&lines=%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98+%EC%A0%95%ED%95%A9%EC%84%B1%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%A9%EB%8B%88%EB%8B%A4;%EB%8F%99%EC%8B%9C%EC%84%B1%EA%B3%BC+%EB%A9%B1%EB%93%B1%EC%84%B1%EC%9D%84+%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A1%9C+%EC%A6%9D%EB%AA%85%ED%95%A9%EB%8B%88%EB%8B%A4;%EC%9E%A5%EC%95%A0%EB%8A%94+%EC%82%AC%EC%9A%A9%EC%9E%90+%EB%AA%A8%EB%A5%B4%EA%B2%8C%2C+%EB%92%A4%EC%97%90%EC%84%9C+%EC%A1%B0%EC%9A%A9%ED%9E%88+%EC%B2%98%EB%A6%AC%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
 </a>
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center">
+      <br/>
+      <b>💡 My Motto</b>
+      <h3>" 사용자에게는 새로운 경험만, 장애는 보이지 않는 곳에서 "</h3>
+      <sub>사용자는 아무 일도 없었던 것처럼 서비스를 즐기고,<br/>장애는 뒤에서 제가 조용히 감지하고, 복구하고, 다시 일어나지 않게 만듭니다.</sub>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -23,7 +37,7 @@ public class HongJuHwan {
     String education = "강원대학교 컴퓨터공학과 졸업";
     String training  = "신한DS 금융 SW 아카데미 7기 수료 (2026.11)";
     String[] focus   = { "Transaction", "Concurrency", "Idempotency", "Failure Recovery" };
-    String motto     = "설계 주장은 실행 가능한 테스트로 증명한다";
+    String motto     = "사용자는 새로운 경험만, 장애는 내가 뒤에서 조용히";
 }
 ```
 
