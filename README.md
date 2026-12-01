@@ -1,34 +1,118 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=190&section=header&text=Hong%20Ju%20Hwan&fontSize=46&fontAlignY=35&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring&descAlignY=56&animation=fadeIn" width="100%" />
-
-### Backend Developer
-
-**트랜잭션 정합성 · 동시성 · 실패 복구를 코드와 테스트로 검증합니다.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hong%20Ju%20Hwan&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/juhwanz">
-  <img src="https://img.shields.io/badge/GitHub-juhwanz-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=1000&color=2C9CB5&center=true&vCenter=true&width=640&lines=%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98+%EC%A0%95%ED%95%A9%EC%84%B1%EC%9D%84+%EC%84%A4%EA%B3%84%ED%95%A9%EB%8B%88%EB%8B%A4;%EB%8F%99%EC%8B%9C%EC%84%B1%EA%B3%BC+%EB%A9%B1%EB%93%B1%EC%84%B1%EC%9D%84+%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A1%9C+%EC%A6%9D%EB%AA%85%ED%95%A9%EB%8B%88%EB%8B%A4;%EC%8B%A4%ED%8C%A8%ED%95%B4%EB%8F%84+%EB%B3%B5%EA%B5%AC%EB%90%98%EB%8A%94+%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
 </a>
-<a href="mailto:ghdwnghks209@naver.com">
-  <img src="https://img.shields.io/badge/Email-Contact-03C75A?style=for-the-badge&logo=naver&logoColor=white" />
-</a>
+
+<br/>
+
+<a href="mailto:ghdwnghks209@naver.com"><img src="https://img.shields.io/badge/Email-ghdwnghks209%40naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
+<a href="https://github.com/juhwanz?tab=repositories"><img src="https://img.shields.io/badge/Repositories-juhwanz-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
----
+<br/>
 
 ## 👋 About Me
 
-- 🎓 강원대학교 컴퓨터공학과 졸업
-- ☕ **Java / Spring 기반 백엔드 개발**에 집중하고 있습니다.
-- 기능 구현을 넘어 트랜잭션 경계, 동시성, 멱등성, 조회 성능과 실패 복구를 함께 설계합니다.
-- 기술 선택을 `문제 → 제약과 실패 시나리오 → 선택 → 구현 → 검증 → Trade-off`의 흐름으로 기록합니다.
+```java
+public class HongJuHwan {
+    String role      = "Backend Developer";
+    String education = "강원대학교 컴퓨터공학과 졸업";
+    String training  = "신한DS 금융 SW 아카데미 7기 수료 (2026.11)";
+    String[] focus   = { "Transaction", "Concurrency", "Idempotency", "Failure Recovery" };
+    String motto     = "설계 주장은 실행 가능한 테스트로 증명한다";
+}
+```
 
----
+- ☕ **Java / Spring 기반 백엔드 개발**에 집중하고 있습니다.
+- 🔒 기능 구현을 넘어 **트랜잭션 경계, 동시성, 멱등성, 조회 성능, 실패 복구**를 함께 설계합니다.
+- 📝 기술 선택을 `문제 → 제약과 실패 시나리오 → 선택 → 구현 → 검증 → Trade-off` 흐름으로 기록합니다.
+
+<br/>
+
+## 🏆 Education & Awards
+
+| 기간 | 내용 |
+|:---:|---|
+| **2026.11** | 🥇 **신한DS 금융 SW 아카데미 7기 — 개인 우수상** |
+| **2026.11** | 🥉 **신한DS 금융 SW 아카데미 7기 — 팀 장려상** |
+| **2026.11** | 🎓 신한DS 금융 SW 아카데미 7기 수료 |
+| — | 🎓 강원대학교 컴퓨터공학과 졸업 |
+
+<br/>
+
+## 🛠 Tech Stack
+
+<div align="center">
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=java,spring,gradle,hibernate&theme=dark" /><br/>
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Spring Modulith](https://img.shields.io/badge/Spring_Modulith-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![QueryDSL](https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square)
+![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
+
+**Data**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,redis&theme=dark" /><br/>
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
+![Redisson](https://img.shields.io/badge/Redisson-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Infra & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,linux&theme=dark" />
+
+**Quality & Testing**<br/>
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square&logo=testcontainers&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Gitleaks](https://img.shields.io/badge/Gitleaks-E44D26?style=flat-square)
+![ADR](https://img.shields.io/badge/ADR-Architecture_Decision_Record-4285F4?style=flat-square)
+
+**Also Worked With**<br/>
+<img src="https://skillicons.dev/icons?i=react,ts,python,fastapi&theme=dark" />
+
+</div>
+
+<br/>
 
 ## 🚀 Featured Projects
 
-### 🛒 E-Shop
+### 💳 DonWorry &nbsp;<sub>신한DS 금융 SW 아카데미 7기 팀 프로젝트</sub>
+
+> **온라인 가맹점을 위한 결제·정산 관리와 이상거래(FDS)·내부자 이상 접근 대응 B2B 서비스**
+
+![Java](https://img.shields.io/badge/Java-21-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Modulith](https://img.shields.io/badge/Spring_Modulith-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![React](https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-LangGraph-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+```text
+결제 요청 → 위험평가 → 의심 결제 보류 → 사건 조사(AI 보고서) → 직원 판정 → 매입/취소 → 정산(D+3)
+```
+
+| 관점 | 설계와 검증 |
+|---|---|
+| **My Role** | `identity` 모듈 담당 — 계정·권한·가맹점·이용 신청, **직원 접근 기록과 계정 보안 정지** · 프론트엔드 병행 |
+| **Architecture** | Spring Modulith 기반 모듈러 모놀리스, 공개 `api/` 경계와 모듈 의존 규칙 자동 검사, 커밋 후 이벤트 |
+| **Security** | 내부자 이상 접근 탐지·관제, CSRF 기본 활성화, 운영 프로필에서 시연용 API 차단, 개인정보 암호화·HMAC |
+| **AI Integration** | FastAPI + LangGraph 조사 서버가 읽기 전용 Tool API로 증거 수집, **최종 판정은 직원이 수행** |
+| **Evidence** | 80건 이상의 ADR로 설계 결정 기록, GitHub Actions CI, VM 배포·백업·복구 스크립트 |
+
+<p>
+  <a href="https://github.com/team-sweethan/DonWorry"><img src="https://img.shields.io/badge/Team_Repository-DonWorry-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/juhwanz/donworry_personal"><img src="https://img.shields.io/badge/Personal_Improvement-donworry__personal-181717?style=for-the-badge&logo=github" /></a>
+</p>
+
+<br/>
+
+### 🛒 E-Shop &nbsp;<sub>개인 프로젝트</sub>
 
 > **고트래픽 주문 환경의 재고 정합성·멱등성·상품 단위 대기열을 검증하는 Spring Boot 백엔드 PoC**
 
@@ -54,11 +138,12 @@
   <a href="https://github.com/juhwanz/eshop-refac/blob/main/docs/load-testing.md"><img src="https://img.shields.io/badge/Docs-Load_Test-EF652A?style=for-the-badge" /></a>
 </p>
 
----
+<br/>
 
-### 🎂 CakeShop
+### 🎂 CakeShop &nbsp;<sub>신한DS 금융 SW 아카데미 7기 팀 프로젝트</sub>
 
-> **상품 탐색부터 주문·결제·픽업, 회원·커뮤니티·관리자 운영까지 연결한 팀 커머스 프로젝트**
+> **상품 탐색부터 주문·결제·픽업, 회원·커뮤니티·관리자 운영까지 연결한 팀 커머스 프로젝트** <br/>
+> DonWorry의 가맹점 연동 사례로도 사용됩니다.
 
 ![Java](https://img.shields.io/badge/Java-21-E76F00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.0.2-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -66,6 +151,7 @@
 ![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
 
 | 관점 | 설계와 검증 |
 |---|---|
@@ -76,22 +162,11 @@
 | **Storage** | 공통 저장소 계약과 AWS SDK for Java v2 기반 S3 연동 |
 
 <p>
-  <a href="https://github.com/juhwanz/cakeshop_PV"><img src="https://img.shields.io/badge/Personal_Improvement-cakeshop__PV-181717?style=for-the-badge&logo=github" /></a>
   <a href="https://github.com/team-sweethan/cakeshop"><img src="https://img.shields.io/badge/Team_Repository-cakeshop-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/juhwanz/cakeshop_PV"><img src="https://img.shields.io/badge/Personal_Improvement-cakeshop__PV-181717?style=for-the-badge&logo=github" /></a>
 </p>
 
----
-
-## 🛠 Skills
-
-| Area | Stack |
-|---|---|
-| **Backend** | Java 21 · Spring Boot · Spring Security · JPA / Hibernate · MyBatis · QueryDSL |
-| **Data** | MariaDB · MySQL · Redis · Flyway |
-| **Infra** | Docker · AWS S3 · GitHub Actions |
-| **Quality** | JUnit 5 · Testcontainers · Gitleaks · k6 · ADR |
-
----
+<br/>
 
 ## 🧭 Engineering Approach
 
@@ -99,6 +174,22 @@
 Problem → Constraints & Failure Scenarios → Decision → Implementation → Verification → Trade-off
 ```
 
-- 설계 주장은 실행 가능한 테스트와 재현 조건으로 뒷받침합니다.
-- 운영에서 검증하지 않은 수치나 구성을 운영 성과로 과장하지 않습니다.
-- Issue, PR, ADR과 문서로 선택의 이유와 다음 개선점을 남깁니다.
+- ✅ 설계 주장은 **실행 가능한 테스트와 재현 조건**으로 뒷받침합니다.
+- 🚫 운영에서 검증하지 않은 수치나 구성을 운영 성과로 **과장하지 않습니다.**
+- 📚 Issue, PR, ADR과 문서로 **선택의 이유와 다음 개선점**을 남깁니다.
+
+<br/>
+
+## 🐍 Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juhwanz/juhwanz/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juhwanz/juhwanz/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/juhwanz/juhwanz/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
