@@ -5,7 +5,7 @@
   </linearGradient>
 </defs>
 <style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
+  .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
   .f0{animation:pulse 4.5s 0.00s infinite}
 .f1{animation:pulse 4.5s 0.35s infinite}
 .f2{animation:pulse 4.5s 0.70s infinite}
@@ -17,8 +17,8 @@
 </style>
 <rect x="1" y="1" width="838" height="214" rx="16" fill="#0d1117" stroke="url(#edge)" stroke-width="1.5"/>
 <rect x="1" y="20" width="5" height="176" rx="2.5" fill="#E86A92"/>
-<text x="34" y="40" class="mono" font-size="11" fill="#E86A92" letter-spacing="1.5">TEAM PROJECT  ·  신한DS 금융 SW 아카데미 7기</text>
-<text x="32" y="80" class="sans" font-size="32" font-weight="800" fill="#e6edf3" letter-spacing="-0.5">CakeShop</text>
+<text x="34" y="40" class="sans" font-size="12" font-weight="700" fill="#E86A92">팀 프로젝트  ·  신한DS 금융 SW 아카데미 7기</text>
+<text x="32" y="80" class="sans" font-size="32" font-weight="800" fill="#e6edf3" letter-spacing="-0.5">CakeShop<tspan dx="12" font-size="18" font-weight="600" fill="#8b949e" letter-spacing="0">케이크샵</tspan></text>
 <text x="34" y="108" class="sans" font-size="15" fill="#c9d1d9">상품 탐색부터 주문·결제·픽업, 커뮤니티·관리자 운영까지 연결한 커머스</text>
 <g class="f0"><rect x="34.0" y="130" width="44.0" height="26" rx="13.0" fill="#E86A92" fill-opacity="0.12" stroke="#E86A92" stroke-opacity="0.55"/><text x="56.0" y="147.3" class="sans" font-size="12" fill="#E86A92" text-anchor="middle">탐색</text></g>
 <path d="M84.0 143 h12 m-5 -4 l5 4 l-5 4" stroke="#8b949e" fill="none" stroke-width="1.4"/>

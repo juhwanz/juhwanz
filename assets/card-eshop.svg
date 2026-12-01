@@ -5,7 +5,7 @@
   </linearGradient>
 </defs>
 <style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
+  .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
   .f0{animation:pulse 4.5s 0.00s infinite}
 .f1{animation:pulse 4.5s 0.35s infinite}
 .f2{animation:pulse 4.5s 0.70s infinite}
@@ -17,10 +17,10 @@
 </style>
 <rect x="1" y="1" width="838" height="214" rx="16" fill="#0d1117" stroke="url(#edge)" stroke-width="1.5"/>
 <rect x="1" y="20" width="5" height="176" rx="2.5" fill="#EF652A"/>
-<text x="34" y="40" class="mono" font-size="11" fill="#EF652A" letter-spacing="1.5">PERSONAL PROJECT  ·  BACKEND PoC</text>
-<text x="32" y="80" class="sans" font-size="32" font-weight="800" fill="#e6edf3" letter-spacing="-0.5">E-Shop</text>
+<text x="34" y="40" class="sans" font-size="12" font-weight="700" fill="#EF652A">개인 프로젝트  ·  백엔드 PoC</text>
+<text x="32" y="80" class="sans" font-size="32" font-weight="800" fill="#e6edf3" letter-spacing="-0.5">E-Shop<tspan dx="12" font-size="18" font-weight="600" fill="#8b949e" letter-spacing="0">이커머스 주문 PoC</tspan></text>
 <text x="34" y="108" class="sans" font-size="15" fill="#c9d1d9">고트래픽 주문 환경의 재고 정합성·멱등성·상품 단위 대기열 검증</text>
-<rect x="719.1" y="22" width="96.9" height="28" rx="8" fill="#161b22" stroke="#30363d"/><text x="731.1" y="40" class="mono" font-size="10" fill="#8b949e" letter-spacing="1">ROLE</text><text x="769.1" y="40.5" class="sans" font-size="12" font-weight="600" fill="#e6edf3">Solo</text>
+<rect x="703.7" y="22" width="112.3" height="28" rx="8" fill="#161b22" stroke="#30363d"/><text x="715.7" y="40" class="sans" font-size="11" fill="#8b949e">역할</text><text x="753.7" y="40.5" class="sans" font-size="12" font-weight="600" fill="#e6edf3">1인 개발</text>
 <g class="f0"><rect x="34.0" y="130" width="71.6" height="26" rx="13.0" fill="#EF652A" fill-opacity="0.12" stroke="#EF652A" stroke-opacity="0.55"/><text x="69.8" y="147.3" class="sans" font-size="12" fill="#EF652A" text-anchor="middle">주문 요청</text></g>
 <path d="M111.6 143 h12 m-5 -4 l5 4 l-5 4" stroke="#8b949e" fill="none" stroke-width="1.4"/>
 <g class="f1"><rect x="129.6" y="130" width="86.5" height="26" rx="13.0" fill="#EF652A" fill-opacity="0.12" stroke="#EF652A" stroke-opacity="0.55"/><text x="172.8" y="147.3" class="sans" font-size="12" fill="#EF652A" text-anchor="middle">ZSet 대기열</text></g>

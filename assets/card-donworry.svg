@@ -5,7 +5,7 @@
   </linearGradient>
 </defs>
 <style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
+  .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
   .f0{animation:pulse 4.5s 0.00s infinite}
 .f1{animation:pulse 4.5s 0.35s infinite}
 .f2{animation:pulse 4.5s 0.70s infinite}
@@ -17,10 +17,10 @@
 </style>
 <rect x="1" y="1" width="838" height="214" rx="16" fill="#0d1117" stroke="url(#edge)" stroke-width="1.5"/>
 <rect x="1" y="20" width="5" height="176" rx="2.5" fill="#2C9CB5"/>
-<text x="34" y="40" class="mono" font-size="11" fill="#2C9CB5" letter-spacing="1.5">TEAM PROJECT  ·  신한DS 금융 SW 아카데미 7기</text>
-<text x="32" y="80" class="sans" font-size="32" font-weight="800" fill="#e6edf3" letter-spacing="-0.5">DonWorry</text>
+<text x="34" y="40" class="sans" font-size="12" font-weight="700" fill="#2C9CB5">팀 프로젝트  ·  신한DS 금융 SW 아카데미 7기</text>
+<text x="32" y="80" class="sans" font-size="32" font-weight="800" fill="#e6edf3" letter-spacing="-0.5">DonWorry<tspan dx="12" font-size="18" font-weight="600" fill="#8b949e" letter-spacing="0">돈워리</tspan></text>
 <text x="34" y="108" class="sans" font-size="15" fill="#c9d1d9">가맹점 결제·정산 관리 + 이상거래(FDS)·내부자 이상 접근 대응 B2B 서비스</text>
-<rect x="597.0" y="22" width="219.0" height="28" rx="8" fill="#161b22" stroke="#30363d"/><text x="609.0" y="40" class="mono" font-size="10" fill="#8b949e" letter-spacing="1">ROLE</text><text x="647.0" y="40.5" class="sans" font-size="12" font-weight="600" fill="#e6edf3">identity 모듈 · Frontend</text>
+<rect x="594.7" y="22" width="221.3" height="28" rx="8" fill="#161b22" stroke="#30363d"/><text x="606.7" y="40" class="sans" font-size="11" fill="#8b949e">역할</text><text x="644.7" y="40.5" class="sans" font-size="12" font-weight="600" fill="#e6edf3">identity 모듈 · 프론트엔드</text>
 <g class="f0"><rect x="34.0" y="130" width="44.0" height="26" rx="13.0" fill="#2C9CB5" fill-opacity="0.12" stroke="#2C9CB5" stroke-opacity="0.55"/><text x="56.0" y="147.3" class="sans" font-size="12" fill="#2C9CB5" text-anchor="middle">결제</text></g>
 <path d="M84.0 143 h12 m-5 -4 l5 4 l-5 4" stroke="#8b949e" fill="none" stroke-width="1.4"/>
 <g class="f1"><rect x="102.0" y="130" width="68.0" height="26" rx="13.0" fill="#2C9CB5" fill-opacity="0.12" stroke="#2C9CB5" stroke-opacity="0.55"/><text x="136.0" y="147.3" class="sans" font-size="12" fill="#2C9CB5" text-anchor="middle">위험평가</text></g>
@@ -38,5 +38,5 @@
 <rect x="362.2" y="174" width="66.2" height="22" rx="11.0" fill="#8b949e" fill-opacity="0.12" stroke="#8b949e" stroke-opacity="0.55"/><text x="395.3" y="189.0" class="mono" font-size="11" fill="#8b949e" text-anchor="middle">MariaDB</text>
 <rect x="436.4" y="174" width="53.0" height="22" rx="11.0" fill="#8b949e" fill-opacity="0.12" stroke="#8b949e" stroke-opacity="0.55"/><text x="462.9" y="189.0" class="mono" font-size="11" fill="#8b949e" text-anchor="middle">React</text>
 <rect x="497.4" y="174" width="66.2" height="22" rx="11.0" fill="#8b949e" fill-opacity="0.12" stroke="#8b949e" stroke-opacity="0.55"/><text x="530.5" y="189.0" class="mono" font-size="11" fill="#8b949e" text-anchor="middle">FastAPI</text>
-<rect x="571.6" y="174" width="66.2" height="22" rx="11.0" fill="#8b949e" fill-opacity="0.12" stroke="#8b949e" stroke-opacity="0.55"/><text x="604.7" y="189.0" class="mono" font-size="11" fill="#8b949e" text-anchor="middle">89 ADRs</text>
+<rect x="571.6" y="174" width="72.2" height="22" rx="11.0" fill="#8b949e" fill-opacity="0.12" stroke="#8b949e" stroke-opacity="0.55"/><text x="607.7" y="189.0" class="mono" font-size="11" fill="#8b949e" text-anchor="middle">ADR 89건</text>
 </svg>

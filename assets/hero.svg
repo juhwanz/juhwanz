@@ -5,7 +5,7 @@
   </linearGradient>
 </defs>
 <style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
+  .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
   @keyframes heal{0%,8%{fill:#f85149}25%{fill:#d29922}45%,100%{fill:#3fb950}}
   
 </style>
@@ -13,18 +13,18 @@
 <path d="M1 17 a16 16 0 0 1 16 -16 h806 a16 16 0 0 1 16 16 v27 h-838 z" fill="#161b22"/>
 <line x1="1" y1="44" x2="839" y2="44" stroke="#30363d"/>
 <circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
-<text x="88" y="27" class="mono" font-size="13" fill="#8b949e">juhwanz / status</text>
-<g transform="translate(590,11)">
-  <rect width="232" height="22" rx="11" fill="#0f2a1a" stroke="#238636"/>
+<text x="88" y="27" class="sans" font-size="13" fill="#8b949e">juhwanz / 서비스 상태</text>
+<g transform="translate(626,11)">
+  <rect width="196" height="22" rx="11" fill="#0f2a1a" stroke="#238636"/>
   <circle cx="16" cy="11" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
   <circle cx="16" cy="11" r="4" fill="none" stroke="#3fb950"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
-  <text x="30" y="15.5" class="sans" font-size="12" font-weight="600" fill="#3fb950">All Systems Operational</text>
+  <text x="30" y="15.5" class="sans" font-size="12" font-weight="600" fill="#3fb950">모든 서비스 정상 운영 중</text>
 </g>
-<text x="40" y="104" class="sans" font-size="44" font-weight="800" fill="#e6edf3" letter-spacing="-1">Hong Ju Hwan</text>
-<text x="42" y="134" class="sans" font-size="17" fill="#8b949e">Backend Developer <tspan fill="#2C9CB5">·</tspan> Java / Spring <tspan fill="#2C9CB5">·</tspan> 신한DS 금융 SW 아카데미 7기</text>
-<text x="40" y="160" class="mono" font-size="11" fill="#8b949e" letter-spacing="1.5">COMPONENTS</text>
-<text x="230" y="160" class="mono" font-size="11" fill="#8b949e">incidents appear… and heal before users notice</text>
-<text x="40" y="182" class="mono" font-size="13" fill="#c9d1d9">Transaction Integrity</text>
+<text x="40" y="104" class="sans" font-size="46" font-weight="800" fill="#e6edf3" letter-spacing="-1">홍주환<tspan dx="14" font-size="20" font-weight="600" fill="#8b949e" letter-spacing="0">Hong Ju Hwan</tspan></text>
+<text x="42" y="134" class="sans" font-size="17" fill="#8b949e">Java / Spring 백엔드 개발자 <tspan fill="#2C9CB5">·</tspan> 신한DS 금융 SW 아카데미 7기 수료</text>
+<text x="40" y="160" class="sans" font-size="12" font-weight="600" fill="#8b949e">점검 항목</text>
+<text x="230" y="160" class="sans" font-size="12" fill="#8b949e">장애가 생겨도, 사용자가 알아채기 전에 복구돼요</text>
+<text x="40" y="182" class="sans" font-size="14" font-weight="600" fill="#c9d1d9">트랜잭션 정합성</text>
 <rect x="230.0" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="241.4" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="252.8" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
@@ -67,8 +67,8 @@
 <rect x="674.6" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="686.0" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="697.4" y="168" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
-<text x="800" y="182" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">Operational</text>
-<text x="40" y="209" class="mono" font-size="13" fill="#c9d1d9">Concurrency Control</text>
+<text x="800" y="182" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">정상</text>
+<text x="40" y="209" class="sans" font-size="14" font-weight="600" fill="#c9d1d9">동시성 제어</text>
 <rect x="230.0" y="195" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="241.4" y="195" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="252.8" y="195" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
@@ -111,8 +111,8 @@
 <rect x="674.6" y="195" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="686.0" y="195" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="697.4" y="195" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
-<text x="800" y="209" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">Operational</text>
-<text x="40" y="236" class="mono" font-size="13" fill="#c9d1d9">Idempotency</text>
+<text x="800" y="209" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">정상</text>
+<text x="40" y="236" class="sans" font-size="14" font-weight="600" fill="#c9d1d9">멱등성 보장</text>
 <rect x="230.0" y="222" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="241.4" y="222" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="252.8" y="222" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
@@ -155,8 +155,8 @@
 <rect x="674.6" y="222" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="686.0" y="222" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="697.4" y="222" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
-<text x="800" y="236" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">Operational</text>
-<text x="40" y="263" class="mono" font-size="13" fill="#c9d1d9">Failure Recovery</text>
+<text x="800" y="236" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">정상</text>
+<text x="40" y="263" class="sans" font-size="14" font-weight="600" fill="#c9d1d9">장애 복구</text>
 <rect x="230.0" y="249" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="241.4" y="249" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="252.8" y="249" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
@@ -199,8 +199,8 @@
 <rect x="674.6" y="249" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
 <rect x="686.0" y="249" width="8" height="18" rx="2" fill="#3fb950" style="animation:heal 6s 2.89s infinite"/>
 <rect x="697.4" y="249" width="8" height="18" rx="2" fill="#3fb950" opacity="0.85"/>
-<text x="800" y="263" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">Operational</text>
+<text x="800" y="263" class="sans" font-size="12" font-weight="600" fill="#3fb950" text-anchor="end">정상</text>
 <line x1="40" y1="302" x2="800" y2="302" stroke="#30363d" stroke-dasharray="3 4"/>
 <text x="420.0" y="342" class="sans" font-size="21" font-weight="700" fill="#e6edf3" text-anchor="middle"><tspan fill="#2C9CB5">“</tspan> 사용자에게는 새로운 경험만, 장애는 보이지 않는 곳에서 <tspan fill="#2C9CB5">”</tspan></text>
-<text x="420.0" y="368" class="sans" font-size="13" fill="#8b949e" text-anchor="middle">장애는 뒤에서 조용히 감지하고, 복구하고, 다시 일어나지 않게 만듭니다.</text>
+<text x="420.0" y="368" class="sans" font-size="13" fill="#8b949e" text-anchor="middle">장애는 제가 뒤에서 조용히 감지하고, 복구하고, 다시 일어나지 않게 만들게요.</text>
 </svg>

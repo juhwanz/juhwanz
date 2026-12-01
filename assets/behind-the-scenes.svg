@@ -5,7 +5,7 @@
   </linearGradient>
 </defs>
 <style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
+  .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
   @keyframes l0{0%,4.3%{opacity:0;transform:translateX(-6px)}6.1%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
 .l0{animation:l0 14.0s infinite}
 @keyframes l1{0%,11.8%{opacity:0;transform:translateX(-6px)}13.6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
@@ -32,21 +32,21 @@
 <path d="M1 17 a16 16 0 0 1 16 -16 h806 a16 16 0 0 1 16 16 v27 h-838 z" fill="#161b22"/>
 <line x1="1" y1="44" x2="839" y2="44" stroke="#30363d"/>
 <circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
-<text x="88" y="27" class="mono" font-size="13" fill="#8b949e">behind-the-scenes.log  —  tail -f</text>
+<text x="88" y="27" class="sans" font-size="13" fill="#8b949e">보이지_않는_곳에서.log  —  tail -f</text>
 
 <rect x="24" y="64" width="230" height="246" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="139.0" y="90" class="mono" font-size="11" fill="#8b949e" text-anchor="middle" letter-spacing="1.5">WHAT USER SEES</text>
+<text x="139.0" y="90" class="sans" font-size="12" font-weight="600" fill="#8b949e" text-anchor="middle">사용자가 보는 화면</text>
 <rect x="54" y="120" width="170" height="40" rx="10" fill="#2C9CB5"/>
 <text x="139.0" y="145" class="sans" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">주문하기</text>
 <g class="ok"><circle cx="139.0" cy="212" r="22" fill="#0f2a1a" stroke="#3fb950" stroke-width="2"/><path d="M129.0 212 l7 7 l13 -14" stroke="#3fb950" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="139.0" y="260" class="sans" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">주문이 완료되었어요</text><text x="139.0" y="284" class="sans" font-size="12" fill="#8b949e" text-anchor="middle">(아무 일도 없었다)</text></g>
-<g class="l0"><text x="282" y="84" class="mono" font-size="13"><tspan fill="#484f58">01  </tspan><tspan fill="#2C9CB5" font-weight="700">REQ </tspan><tspan fill="#c9d1d9">  POST /orders  product=42  qty=1</tspan></text></g>
-<g class="l1"><text x="282" y="110" class="mono" font-size="13"><tspan fill="#484f58">02  </tspan><tspan fill="#d29922" font-weight="700">WARN</tspan><tspan fill="#c9d1d9">  lock busy on product:42 → enter Redis ZSet queue</tspan></text></g>
-<g class="l2"><text x="282" y="136" class="mono" font-size="13"><tspan fill="#484f58">03  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  lock acquired (outside tx) · stock 3 → 2</tspan></text></g>
-<g class="l3"><text x="282" y="162" class="mono" font-size="13"><tspan fill="#484f58">04  </tspan><tspan fill="#d29922" font-weight="700">WARN</tspan><tspan fill="#c9d1d9">  duplicate request · same Idempotency-Key</tspan></text></g>
-<g class="l4"><text x="282" y="188" class="mono" font-size="13"><tspan fill="#484f58">05  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  → return previous result, no double order</tspan></text></g>
-<g class="l5"><text x="282" y="214" class="mono" font-size="13"><tspan fill="#484f58">06  </tspan><tspan fill="#f85149" font-weight="700">ERR </tspan><tspan fill="#c9d1d9">  payment callback failed · status=PENDING</tspan></text></g>
-<g class="l6"><text x="282" y="240" class="mono" font-size="13"><tspan fill="#484f58">07  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  state transition guard → recovery job scheduled</tspan></text></g>
-<g class="l7"><text x="282" y="266" class="mono" font-size="13"><tspan fill="#484f58">08  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  AFTER_COMMIT → product cache evicted</tspan></text></g>
-<g class="l8"><text x="282" y="292" class="mono" font-size="13"><tspan fill="#484f58">09  </tspan><tspan fill="#3fb950" font-weight="700">OK  </tspan><tspan fill="#c9d1d9">  recovered · user impact: none</tspan></text></g>
+<g class="l0"><text x="282" y="84" class="mono" font-size="13"><tspan fill="#484f58">01  </tspan><tspan fill="#2C9CB5" font-weight="700">REQ </tspan><tspan fill="#c9d1d9">  POST /orders  상품 42번 · 1개 주문</tspan></text></g>
+<g class="l1"><text x="282" y="110" class="mono" font-size="13"><tspan fill="#484f58">02  </tspan><tspan fill="#d29922" font-weight="700">WARN</tspan><tspan fill="#c9d1d9">  상품 42번 락 사용 중 → Redis 대기열 진입</tspan></text></g>
+<g class="l2"><text x="282" y="136" class="mono" font-size="13"><tspan fill="#484f58">03  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  트랜잭션 밖에서 락 획득 · 재고 3 → 2</tspan></text></g>
+<g class="l3"><text x="282" y="162" class="mono" font-size="13"><tspan fill="#484f58">04  </tspan><tspan fill="#d29922" font-weight="700">WARN</tspan><tspan fill="#c9d1d9">  같은 Idempotency-Key로 중복 요청 감지</tspan></text></g>
+<g class="l4"><text x="282" y="188" class="mono" font-size="13"><tspan fill="#484f58">05  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  → 이전 결과 반환, 이중 주문 없음</tspan></text></g>
+<g class="l5"><text x="282" y="214" class="mono" font-size="13"><tspan fill="#484f58">06  </tspan><tspan fill="#f85149" font-weight="700">ERR </tspan><tspan fill="#c9d1d9">  결제 콜백 실패 · 상태 PENDING</tspan></text></g>
+<g class="l6"><text x="282" y="240" class="mono" font-size="13"><tspan fill="#484f58">07  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  상태 전이 검증 → 복구 작업 예약</tspan></text></g>
+<g class="l7"><text x="282" y="266" class="mono" font-size="13"><tspan fill="#484f58">08  </tspan><tspan fill="#8b949e" font-weight="700">INFO</tspan><tspan fill="#c9d1d9">  AFTER_COMMIT → 상품 캐시 무효화</tspan></text></g>
+<g class="l8"><text x="282" y="292" class="mono" font-size="13"><tspan fill="#484f58">09  </tspan><tspan fill="#3fb950" font-weight="700">OK  </tspan><tspan fill="#c9d1d9">  복구 완료 · 사용자 영향 없음</tspan></text></g>
 <rect x="282" y="305" width="8" height="15" fill="#2C9CB5"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>

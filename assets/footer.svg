@@ -5,14 +5,14 @@
   </linearGradient>
 </defs>
 <style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
+  .sans{font-family:Pretendard,'Pretendard Variable',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif} .mono{font-family:'SFMono-Regular',Menlo,Consolas,'D2Coding','Noto Sans Mono CJK KR',monospace}
   
   
 </style>
 <rect x="1" y="1" width="838" height="90" rx="16" fill="#0d1117" stroke="url(#edge)" stroke-width="1.5"/>
 <circle cx="40" cy="46" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="56" y="51" class="mono" font-size="13" fill="#e6edf3">All systems operational</text>
-<text x="56" y="70" class="mono" font-size="11" fill="#8b949e">last incident: handled quietly, behind the scenes</text>
-<text x="800" y="51" class="sans" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="end">방문해 주셔서 감사합니다</text>
-<text x="800" y="70" class="sans" font-size="12" fill="#8b949e" text-anchor="end">오늘도 장애 없는 하루 되세요 :)</text>
+<text x="56" y="51" class="sans" font-size="14" font-weight="600" fill="#e6edf3">모든 서비스 정상 운영 중</text>
+<text x="56" y="70" class="sans" font-size="12" fill="#8b949e">마지막 장애: 뒤에서 조용히 처리 완료</text>
+<text x="800" y="51" class="sans" font-size="14" font-weight="600" fill="#e6edf3" text-anchor="end">찾아주셔서 감사합니다</text>
+<text x="800" y="70" class="sans" font-size="12" fill="#8b949e" text-anchor="end">오늘도 장애 없는 하루 보내세요 :)</text>
 </svg>

@@ -1,18 +1,21 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Hong Ju Hwan — Backend Developer status page" />
+<img src="./assets/hero.svg" width="100%" alt="홍주환 — 백엔드 개발자 서비스 상태 페이지" />
 
 <br/><br/>
 
 <a href="mailto:ghdwnghks209@naver.com"><img src="https://img.shields.io/badge/Email-ghdwnghks209%40naver.com-0d1117?style=for-the-badge&logo=naver&logoColor=03C75A&labelColor=0d1117" /></a>
 <a href="https://github.com/juhwanz?tab=repositories"><img src="https://img.shields.io/badge/GitHub-juhwanz-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" /></a>
-<img src="https://img.shields.io/badge/Status-Open_to_Work-0d1117?style=for-the-badge&logo=statuspage&logoColor=3fb950&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/%EC%83%81%ED%83%9C-%ED%95%A8%EA%BB%98%ED%95%A0_%ED%8C%80%EC%9D%84_%EC%B0%BE%EB%8A%94_%EC%A4%91-0d1117?style=for-the-badge&logo=statuspage&logoColor=3fb950&labelColor=0d1117" />
 
 </div>
 
 <br/>
 
-## 👋 About Me
+## 👋 안녕하세요, 홍주환입니다
+
+> 사용자는 아무 일 없었던 것처럼, 장애는 보이지 않는 곳에서 조용히.<br/>
+> **그 뒤편을 책임지는 Java / Spring 백엔드 개발자**가 되고 싶어요.
 
 ```java
 public class HongJuHwan {
@@ -24,23 +27,23 @@ public class HongJuHwan {
 }
 ```
 
-- ☕ **Java / Spring 기반 백엔드 개발**에 집중하고 있습니다.
-- 🔒 기능 구현을 넘어 **트랜잭션 경계, 동시성, 멱등성, 조회 성능, 실패 복구**를 함께 설계합니다.
-- 📝 기술 선택을 `문제 → 제약과 실패 시나리오 → 선택 → 구현 → 검증 → Trade-off` 흐름으로 기록합니다.
+- ☕ **Java / Spring 기반 백엔드 개발**에 집중하고 있어요.
+- 🔒 기능 구현을 넘어 **트랜잭션 경계, 동시성, 멱등성, 조회 성능, 실패 복구**까지 함께 고민해요.
+- 📝 기술 선택을 `문제 → 제약과 실패 시나리오 → 선택 → 구현 → 검증 → Trade-off` 흐름으로 기록해요.
 
 <br/>
 
-## 🔧 Behind the Scenes
+## 🔧 보이지 않는 곳에서 일어나는 일
 
 <div align="center">
 <img src="./assets/behind-the-scenes.svg" width="100%" alt="사용자는 주문 완료만 보고, 뒤에서는 락 대기·중복 요청·결제 실패가 조용히 처리되는 로그" />
 <br/>
-<sub>※ E-Shop · CakeShop · DonWorry에서 실제로 다룬 장애 시나리오를 한 화면으로 재구성한 연출입니다.</sub>
+<sub>※ E-Shop · CakeShop · DonWorry에서 실제로 다룬 장애 시나리오를 한 화면으로 재구성한 연출이에요.</sub>
 </div>
 
 <br/>
 
-## 🏆 Education & Awards
+## 🏆 학력 · 교육 · 수상
 
 | 기간 | 내용 |
 |:---:|---|
@@ -53,7 +56,7 @@ public class HongJuHwan {
 
 <br/>
 
-## 🛠 Tech Stack
+## 🛠 기술 스택
 
 <div align="center">
 
@@ -71,17 +74,17 @@ public class HongJuHwan {
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
 ![Redisson](https://img.shields.io/badge/Redisson-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-**Infra & DevOps**<br/>
+**Infra · DevOps**<br/>
 <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,linux&theme=dark" />
 
-**Quality & Testing**<br/>
+**품질 · 테스트**<br/>
 ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square&logo=testcontainers&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
 ![Gitleaks](https://img.shields.io/badge/Gitleaks-E44D26?style=flat-square)
 ![ADR](https://img.shields.io/badge/ADR-Architecture_Decision_Record-4285F4?style=flat-square)
 
-**Also Worked With**<br/>
+**함께 다뤄본 기술**<br/>
 <img src="https://skillicons.dev/icons?i=react,ts,python,fastapi&theme=dark" />
 
 </div>
@@ -90,11 +93,11 @@ public class HongJuHwan {
 
 <br/>
 
-## 🚀 Featured Projects
+## 🚀 대표 프로젝트
 
-### 🗂 Repository Map
+### 🗂 레포지토리 한눈에 보기
 
-<sub>팀 레포와 수료 후 개인적으로 이어가는 레포를 구분했습니다.</sub>
+<sub>팀 레포와, 수료 후 개인적으로 이어가고 있는 레포를 나눠 두었어요. 이름을 누르면 바로 이동해요.</sub>
 
 | 프로젝트 | 👥 팀 레포 | 🙋 개인 레포 | 관계 |
 |---|---|---|---|
@@ -110,7 +113,7 @@ public class HongJuHwan {
 <a href="https://github.com/team-sweethan/DonWorry"><img src="./assets/card-donworry.svg" width="100%" alt="DonWorry" /></a>
 
 <details>
-<summary><b>💳 DonWorry — 설계와 검증 자세히 보기</b></summary>
+<summary><b>💳 DonWorry — 설계와 검증 자세히 보기 (클릭)</b></summary>
 <br/>
 
 | 관점 | 설계와 검증 |
@@ -131,7 +134,7 @@ public class HongJuHwan {
 <a href="https://github.com/juhwanz/eshop-refac"><img src="./assets/card-eshop.svg" width="100%" alt="E-Shop" /></a>
 
 <details>
-<summary><b>🛒 E-Shop — 설계와 검증 자세히 보기</b></summary>
+<summary><b>🛒 E-Shop — 설계와 검증 자세히 보기 (클릭)</b></summary>
 <br/>
 
 | 관점 | 설계와 검증 |
@@ -154,7 +157,7 @@ public class HongJuHwan {
 <a href="https://github.com/team-sweethan/cakeshop"><img src="./assets/card-cakeshop.svg" width="100%" alt="CakeShop" /></a>
 
 <details>
-<summary><b>🎂 CakeShop — 설계와 검증 자세히 보기</b></summary>
+<summary><b>🎂 CakeShop — 설계와 검증 자세히 보기 (클릭)</b></summary>
 <br/>
 
 | 관점 | 설계와 검증 |
@@ -174,19 +177,19 @@ public class HongJuHwan {
 
 <br/>
 
-## 🧭 Engineering Approach
+## 🧭 이렇게 일해요
 
 ```text
-Problem → Constraints & Failure Scenarios → Decision → Implementation → Verification → Trade-off
+문제 정의 → 제약과 실패 시나리오 → 선택 → 구현 → 검증 → Trade-off
 ```
 
-- ✅ 설계 주장은 **실행 가능한 테스트와 재현 조건**으로 뒷받침합니다.
-- 🚫 운영에서 검증하지 않은 수치나 구성을 운영 성과로 **과장하지 않습니다.**
-- 📚 Issue, PR, ADR과 문서로 **선택의 이유와 다음 개선점**을 남깁니다.
+- ✅ 설계 주장은 **실행 가능한 테스트와 재현 조건**으로 증명해요.
+- 🚫 운영에서 검증하지 않은 수치나 구성을 운영 성과로 **부풀리지 않아요.**
+- 📚 Issue, PR, ADR과 문서로 **선택한 이유와 다음 개선점**을 남겨요.
 
 <br/>
 
-## 🐍 Contributions
+## 🌱 오늘도 잔디 심는 중
 
 <div align="center">
 
@@ -200,4 +203,4 @@ Problem → Constraints & Failure Scenarios → Decision → Implementation → 
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="All systems operational" />
+<img src="./assets/footer.svg" width="100%" alt="모든 서비스 정상 운영 중" />
