@@ -95,6 +95,17 @@ public class HongJuHwan {
 
 ## 🚀 Featured Projects
 
+### 🗂 Repository Map
+
+| 프로젝트 | 👥 팀 레포 | 🙋 개인 레포 | 관계 |
+|---|---|---|---|
+| 💳 **DonWorry** | [team-sweethan/DonWorry](https://github.com/team-sweethan/DonWorry) | [juhwanz/donworry_personal](https://github.com/juhwanz/donworry_personal) | 수료 후 개인적으로 이어서 개선 |
+| 🎂 **CakeShop** | [team-sweethan/cakeshop](https://github.com/team-sweethan/cakeshop) | [juhwanz/cakeshop_PV](https://github.com/juhwanz/cakeshop_PV) | 1차 팀 커머스 프로젝트 → 개인 개선 |
+| 🔗 **CakeShop × DonWorry** | [team-sweethan/cakeshop_refactoring](https://github.com/team-sweethan/cakeshop_refactoring) | — | DonWorry 결제 연동을 위해 리팩터링한 가맹점 쇼핑몰 |
+| 🛒 **E-Shop** | — | [juhwanz/eshop-refac](https://github.com/juhwanz/eshop-refac) | 개인 백엔드 PoC |
+
+<br/>
+
 ### 💳 DonWorry &nbsp;<sub>신한DS 금융 SW 아카데미 7기 팀 프로젝트</sub>
 
 > **온라인 가맹점을 위한 결제·정산 관리와 이상거래(FDS)·내부자 이상 접근 대응 B2B 서비스**
@@ -177,6 +188,7 @@ public class HongJuHwan {
 
 <p>
   <a href="https://github.com/team-sweethan/cakeshop"><img src="https://img.shields.io/badge/Team_Repository-cakeshop-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/team-sweethan/cakeshop_refactoring"><img src="https://img.shields.io/badge/DonWorry_연동-cakeshop__refactoring-0F2027?style=for-the-badge&logo=github" /></a>
   <a href="https://github.com/juhwanz/cakeshop_PV"><img src="https://img.shields.io/badge/Personal_Improvement-cakeshop__PV-181717?style=for-the-badge&logo=github" /></a>
 </p>
 
